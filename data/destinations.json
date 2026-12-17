@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1",
+    "name": "Bali",
+    "country": "Indonesia",
+    "category": "Beach",
+    "price": 1200,
+    "rating": 4.8,
+    "popular": true
+  },
+  {
+    "id": "2",
+    "name": "Paris",
+    "country": "France",
+    "category": "City",
+    "price": 1500,
+    "rating": 4.7,
+    "popular": true
+  },
+  {
+    "id": "3",
+    "name": "Swiss Alps",
+    "country": "Switzerland",
+    "category": "Nature",
+    "price": 2200,
+    "rating": 4.9,
+    "popular": true
+  },
+  {
+    "id": "4",
+    "name": "Tokyo",
+    "country": "Japan",
+    "category": "City",
+    "price": 1800,
+    "rating": 4.6,
+    "popular": true
+  },
+  {
+    "id": "5",
+    "name": "Phuket",
+    "country": "Thailand",
+    "category": "Beach",
+    "price": 950,
+    "rating": 4.5,
+    "popular": false
+  },
+  {
+    "id": "6",
+    "name": "Rome",
+    "country": "Italy",
+    "category": "Historical",
+    "price": 1400,
+    "rating": 4.8,
+    "popular": true
+  },
+  {
+    "id": "7",
+    "name": "Machu Picchu",
+    "country": "Peru",
+    "category": "Adventure",
+    "price": 2000,
+    "rating": 4.9,
+    "popular": false
+  },
+  {
+    "id": "8",
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "category": "City",
+    "price": 1300,
+    "rating": 4.4,
+    "popular": true
+  },
+  {
+    "id": "f0ecc1d6-dfbc-43a2-b8fd-80fff31ee725",
+    "name": "Maldives",
+    "country": "Maldives",
+    "category": "Beach",
+    "price": 2500,
+    "rating": 5,
+    "popular": true
+  },
+  {
+    "id": "d3d0714e-741f-465b-b1da-26f79d656b56",
+    "name": "Pekin",
+    "country": "China",
+    "category": "City",
+    "price": 3000,
+    "rating": 4.3,
+    "popular": true
+  },
+  {
+    "id": "8f735f10-0a7c-4112-a6f9-0f5e3140de85",
+    "name": "Maldives",
+    "country": "Maldives",
+    "category": "Beach",
+    "price": 2500,
+    "rating": 5,
+    "popular": true
+  }
+]
