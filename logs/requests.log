@@ -1,0 +1,12 @@
+2026-12-17T16:35:01.339Z | GET | / | 200 | 32 ms
+2026-12-17T16:35:01.603Z | GET | /style.css | 200 | 4 ms
+2026-12-17T16:35:01.607Z | GET | /app.js | 200 | 2 ms
+2026-12-17T16:35:01.648Z | GET | /api/destinations | 200 | 5 ms
+2026-12-17T16:35:23.799Z | GET | /api/destinations | 200 | 3 ms
+2026-12-17T16:35:54.297Z | GET | /api/destinations/999 | 404 | 3 ms
+2026-12-17T16:36:13.694Z | PUT | /api/destinations | 405 | 1 ms
+2026-12-17T16:37:02.974Z | PUT | /random-page | 404 | 2 ms
+2026-12-17T16:37:14.190Z | PUT | / | 405 | 14 ms
+2026-12-17T16:37:22.371Z | POST | / | 405 | 2 ms
+2026-12-17T16:37:43.242Z | POST | //api/destinations | 404 | 2 ms
+2026-12-17T16:37:52.642Z | POST | /api/destinations | 400 | 2 ms

@@ -1,16 +1,24 @@
+import { appendFile, mkdir } from 'node:fs/promises';
 
-import { appendFile } from 'node:fs/promises';
+const LOG_DIR = new URL('../logs/', import.meta.url);
+const LOG_FILE = new URL('../logs/requests.log', import.meta.url);
 
-const LOG_FILE = new URL('../logs/server.log', import.meta.url);
+export function logRequest(req, res) {
+    const startTime = Date.now();
 
-export async function logRequest(req) {
-    const timestamp = new Date().toISOString();
+    res.on('finish', async () => {
+        const timestamp = new Date().toISOString();
+        const duration = Date.now() - startTime;
 
-    const message = `${timestamp} | ${req.method} | ${req.url}\n`;
+        const message = `${timestamp} | ${req.method} | ${req.url} | ${res.statusCode} | ${duration} ms\n`;
 
-    try {
-        await appendFile(LOG_FILE, message);
-    } catch (error) {
-        console.error('Failed to write log:', error.message);
-    }
+        console.log(message.trim());
+
+        try {
+            await mkdir(LOG_DIR, { recursive: true });
+            await appendFile(LOG_FILE, message, 'utf-8');
+        } catch (error) {
+            console.error('Failed to write request log:', error.message);
+        }
+    });
 }

@@ -28,7 +28,7 @@ export async function getAll() {
 export async function getById(id) {
     const destinations = await readData();
 
-    return destinations.find(destinations => destinations.id === id);
+    return destinations.find(destination => destination.id === id);
 }
 
 export async function create(data) {
